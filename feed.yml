@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-11 16:49">
+  <shop>
+    <name>Симметрия</name>
+    <company>Студия дизайна, ремонта и строительства «Симметрия»</company>
+    <url>https://simmetria-remont.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Ремонт и отделка</category>
+      <category id="2">Дизайн интерьеров</category>
+      <category id="3">Строительство и мебель</category>
+      <category id="4">Приёмка недвижимости</category>
+    </categories>
+    <sets>
+      <set id="remont-kvartir">
+        <name>Ремонт квартир и домов под ключ в Новосибирске</name>
+        <url>https://simmetria-remont.ru/apartment</url>
+      </set>
+      <set id="remont-commercial">
+        <name>Ремонт коммерческих помещений</name>
+        <url>https://simmetria-remont.ru/office</url>
+      </set>
+      <set id="design-interior">
+        <name>Дизайн интерьеров</name>
+        <url>https://simmetria-remont.ru/design-house</url>
+      </set>
+      <set id="priemka-kvartir">
+        <name>Приёмка квартир от застройщика</name>
+        <url>https://simmetria-remont.ru/</url>
+      </set>
+    </sets>
+    <offers>
+      <offer id="1" available="true">
+        <name>Ремонт квартир и домов под ключ</name>
+        <url>https://simmetria-remont.ru/apartment</url>
+        <price>8500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>remont-kvartir</set-ids>
+        <picture>https://static.tildacdn.com/tila6662-3466-4134-b861-383662643961/DSC_7865.JPG</picture>
+        <description>Комплексный ремонт квартир и загородных домов под ключ в Новосибирске. Фиксированная смета, прозрачные этапы работ, гарантия по договору.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="2" available="true">
+        <name>Ремонт офисов, ресторанов, кафе и магазинов под ключ</name>
+        <url>https://simmetria-remont.ru/office</url>
+        <price>7500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>remont-commercial</set-ids>
+        <picture>https://static.tildacdn.com/tila6434-3535-4466-b533-626162373535/photo.png</picture>
+        <description>Отделка и ремонт коммерческих помещений под ключ: офисы, кафе, рестораны, торговые площади. Соблюдение сроков и технических регламентов.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="3" available="true">
+        <name>Фиксированный ремонт для арендного жилья и инвестиций</name>
+        <url>https://simmetria-remont.ru/smart</url>
+        <price>7500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>remont-kvartir</set-ids>
+        <picture>https://static.tildacdn.com/tila3039-3338-4831-a366-653562633562/_.jpg</picture>
+        <description>Ремонт квартир по фиксированному тарифу с готовым дизайн-проектом. Оптимальное решение для сдачи в аренду и инвестиционной недвижимости.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="4" available="true">
+        <name>Отделка холлов и мест общего пользования в новостройках</name>
+        <url>https://simmetria-remont.ru/</url>
+        <price>5000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>remont-commercial</set-ids>
+        <picture>https://static.tildacdn.com/tild3066-3835-4130-b162-343564336463/IMG_3158.JPG</picture>
+        <description>Чистовая и дизайнерская отделка входных групп, холлов и мест общего пользования (МОП) для застройщиков и управляющих компаний.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="5" available="true">
+        <name>Дизайн интерьеров жилых помещений</name>
+        <url>https://simmetria-remont.ru/design-house</url>
+        <price>1000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <set-ids>design-interior</set-ids>
+        <picture>https://static.tildacdn.com/tila3430-3962-4463-b661-656339613061/photo.png</picture>
+        <description>Разработка индивидуального дизайн-проекта квартиры или дома строго под ваш бюджет с 3D-визуализацией и рабочими чертежами.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="6" available="true">
+        <name>Дизайн интерьеров коммерческих объектов</name>
+        <url>https://simmetria-remont.ru/design-house</url>
+        <price>1000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <set-ids>design-interior</set-ids>
+        <picture>https://static.tildacdn.com/tild3664-3366-4738-a466-633539623931/photo_2025-03-13_18-.jpg</picture>
+        <description>Функциональное и эргономичное проектирование интерьеров для офисов, заведений общепита, салонов и ритейла.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="7" available="true">
+        <name>Изготовление корпусной и встроенной мебели на заказ</name>
+        <url>https://simmetria-remont.ru/</url>
+        <price>50000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <set-ids>remont-kvartir</set-ids>
+        <picture>https://static.tildacdn.com/tild6332-6666-4566-a465-383962396661/IVP_9844.jpg</picture>
+        <description>Производство корпусной и встроенной мебели по индивидуальным размерам под дизайн-проект: кухни, гардеробные, шкафы.</description>
+        <param name="Единица измерения">п.м.</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="8" available="true">
+        <name>Малоэтажное строительство домов под ключ</name>
+        <url>https://simmetria-remont.ru/</url>
+        <price>45000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>3</categoryId>
+        <set-ids>remont-kvartir</set-ids>
+        <picture>https://static.tildacdn.com/tila6365-3833-4230-b262-303035393564/Gemini_Generated_Ima.jpg</picture>
+        <description>Строительство каркасных, комбинированных и каменных загородных домов под ключ с инженерными коммуникациями.</description>
+        <param name="Единица измерения">м²</param>
+        <param name="Тип цены">от</param>
+      </offer>
+
+      <offer id="9" available="true">
+        <name>Приёмка квартир от застройщика с тепловизором</name>
+        <url>https://simmetria-remont.ru/</url>
+        <price>1500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <set-ids>priemka-kvartir</set-ids>
+        <picture>https://static.tildacdn.com/tila3234-6231-4235-b331-653866626638/IMG_2949.JPG</picture>
+        <description>Профессиональная приёмка квартиры в новостройке с тепловизионным обследованием, проверкой геометрии, инженерии и фиксацией дефектов для застройщика.</description>
+        <param name="Единица измерения">услуга</param>
+        <param name="Тип цены">от</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
